@@ -4,7 +4,7 @@
 
 Use this Agent Skill to check referrals after a move, investigate reports of lost links and review placements for Google and Yandex. Start with a few examples or a local export. No paid account is required.
 
-[Cases](examples/english.md) · [Instructions](SKILL.md) · [Profile and risk](references/backlink-profile.md)
+[Cases](examples/english.md) · [Instructions](SKILL.md) · [Profile and risk](references/backlink-profile.md) · [Browse all SEO skills for Google and Yandex](https://github.com/bogzak/seo-skills)
 
 ## Two links, one request
 
