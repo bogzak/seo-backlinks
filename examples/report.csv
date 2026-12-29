@@ -1,0 +1,4 @@
+source_url,target_url,anchor,lost_status,drop_reason,lost,links_in_group
+https://press.example/p,https://docs.example/old?v=2#pdf,Guide v2,,,,1
+https://news.example/a,https://docs.example/beta,Beta,removedfromhtml,,2026-06-05,1
+https://press.example/p,https://docs.example/old?v=2#pdf,Download PDF,,,,1

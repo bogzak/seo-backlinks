@@ -1,0 +1,5 @@
+[
+  {"url":"https://docs.example/old?v=2","status_code":301,"next_url":"https://docs.example/guide?v=2"},
+  {"url":"https://docs.example/guide?v=2","status_code":200},
+  {"url":"https://docs.example/beta","status_code":404}
+]

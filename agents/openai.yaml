@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Backlinks"
+  short_description: "Check backlinks, referring sites and redirects after a move"
+  default_prompt: "Use $seo-backlinks to check backlinks after our site move and separate fixes we own from changes publishers can make."
